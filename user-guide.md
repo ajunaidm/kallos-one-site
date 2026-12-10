@@ -30,7 +30,7 @@ Add your business details, logo and signature once. They appear on every contrac
 - Today (the first tab) is where each day starts: the date, a greeting and the weather, then your next shoot (Next up, or the Today card on a shoot day) with its forecast and golden and blue hour, Owed to you, a short To do list, Getting started and This week: the week's other shoots as small cards you swipe sideways, each with where it stands (All Shoots opens the full list).
 - Tap New (the + in the tab bar on iPhone, or + at the top of Today on iPad and Mac) to Book a Shoot, Plan an Event, Sign a Release, add a person, write a Quote or Invoice, Charge, add an Expense or read a client's message (From a Message). Only the parts you use are there.
 - When nothing at all is booked ahead, Today shows Nothing booked yet: buttons for what's useful now (Book a Shoot, Send a Quote, Check Enquiries, Remind Clients Who Owe You) and a short tip that changes each day; tap Show Me to go straight there. With a shoot ahead but nothing else this week, it shows Ideas for today instead: the same buttons, a photography tip and a Kallos One tip, new each day. Today never shows a heading with nothing under it.
-- Beside the greeting is a sun dial: today's sun path, with golden hour as a solid line and blue hour as a dotted one at each end and their start and end times beside them, the sun where it is now, and the temperature. After the evening's blue hour it shows tomorrow's. Under it, one line shows the temperature over the next hours, with the coolest and warmest points marked and the chance of rain as faint bars with an umbrella and the percentage. Under the line, a lane shows golden hour as a solid stretch and blue hour as a dotted one, and small boxes give every start and end time. Both are for where you are now (Kallos One asks for your location the first time and uses it only for the weather and light; it's never saved or synced). Each shoot's card shows the forecast and light at the shoot's own place. When there's a shoot today or a studio address, tap the sun dial or the line to show the weather there instead.
+- Beside the greeting is a sun dial: today's sun path, with golden hour as a solid line and blue hour as a dotted one at each end and their start and end times beside them, the sun where it is now, and the temperature. After the evening's blue hour it shows tomorrow's. Under it, one line shows the temperature over the next hours, gold where it's warm and blue where it's cool, with the coolest and warmest points marked and the chance of rain as faint bars with an umbrella and the percentage. Under the line, a lane shows golden hour as a solid stretch and blue hour as a dotted one, with when golden hour starts written above it and when blue hour starts below it. Both are for where you are now (Kallos One asks for your location the first time and uses it only for the weather and light; it's never saved or synced). Each shoot's card shows the forecast and light at the shoot's own place.
 - On a new studio, Today starts with Your studio is ready: tap Book your first shoot, Add a model or client (New Model, New Client or Import from Contacts), Plan a wedding or event, or Sign a walk-up release. Only the parts you chose in What You Shoot are there. Under them, Look around with a sample studio opens a sample studio to explore, and How Kallos One works opens this Help. Sample data is also in the quick switches at the top of Settings.
 - A booking opens like a ticket: the day and time, the place with Directions, and chips for what's signed, what's paid and the weather. Below are Paperwork (one row per document: tap Sign, or tap a signed one to preview, share or email it), Money, People, Plan and Gallery. The one thing to do next is the button at the bottom; tap Edit to change the booking, or ⋯ for everything else.
 - On a day of a wedding or event, Paperwork shows the event's Event Agreement (signed, not signed yet, or changed since): tap it to open the agreement or sign it. Money shows the whole event's money.
@@ -160,7 +160,8 @@ Add models by hand or from Contacts, and choose whether they also go into Contac
 
 1. Open Models and tap +.
 2. New Model: enter their first name, middle name (optional) and last name, email and phone, then choose Kallos One Only or Kallos One + Contacts.
-3. Import from Contacts: pick a contact. If they have several numbers, emails or addresses, choose the ones to use. To add several people at once, tick them all and tap Done; each gets their first number, email and address, which you can change on their page.
+3. Import from Contacts: search by name, phone number, email or company, tick one person or several, and tap Add. People already in the list are marked, and when you have more than one account (such as Gmail and iCloud) you can show just one. If one person has several numbers, emails or addresses, choose the ones to use; several people at once each get their first number, email and address, which you can change on their page.
+3. Settings › Privacy & Data › Show Roles in Contacts writes each person's role in Kallos One (Model, Client, Makeup Artist and so on, or Model, Client for someone who is both) to their contact's Job Title, so the Contacts app and Google Contacts show it and can search it. A job title they already have stays, with the role after it. Add Roles to Contacts Now updates everyone already in Kallos One; after that, roles follow by themselves. Turning it off takes off only what Kallos One added.
 4. A model's page opens ready to read: their headshot, name and one line (city, age and comfort level), with Call, Message, Email, Book and Release under it. Tap Edit at the top to search for their address, add their date of birth, take or choose a headshot or change any detail, then tap Done. Cancel puts back what you changed, except details you sent to or took from Contacts. Leaving the page while editing counts as Done.
 5. Under the name, three figures show your shoots together, the first one and what you've paid them. Below, Shoots lists every shoot, signed release and statement with its status, then Totals; Details shows their details; Model card shows their measurements and portfolio. Private studio notes stay in Kallos One and are never written to Contacts.
 
@@ -289,12 +290,29 @@ Every upcoming booking shows the forecast for the shoot day, with rain, cold, he
 - Forecasts come from Apple WeatherKit using the booking's own location, not where you are.
 - No forecast on the card? Check that the booking has a location, that it's within the next 10 days, and that you have an internet connection the next time you open Kallos One. If forecasts only update when you open the app, turn on Background App Refresh for Kallos One in the iPhone or iPad Settings app (General › Background App Refresh).
 
+### Plan the Light
+
+Golden and blue hour, the sun and the moon, for any place on any day: scout a location, find the best evening, and book a shoot straight from the light.
+
+1. Open it three ways: Plan the Light on a booking (its place and day, with your shoot marked), Plan the Light on Today's sky card, or + › Scout a Location for any place before there's a booking.
+2. The whole screen is the sky at the minute you choose. Drag along the ribbon and the sky, the sun on the sun dial and the shadows move with you; Now brings you back to this minute. The time is written large, with what the light is doing (Golden hour · 40 min left) and which way the shadows fall.
+3. Every time is always written out to the minute: both blue hours and both golden hours, sunrise, sunset, moonrise, moonset and the Milky Way. Tap one to go to it.
+4. Pick a day from the strip (each shows its moon) or Another day for any date. Tap the place at the top to search anywhere, use Where I Am, a saved spot or a shoot coming up. The star saves the spot.
+5. Below the sky: the forecast for that hour and how golden hour is likely to look; Where the Light Falls, a map with the sun and moon's directions and how to place your subject; the day's light; tonight's moon and Milky Way; and the best evenings or mornings of the next ten days.
+6. Found the light you want? Book This Shoot opens Book a Shoot with the place, day, start and length filled in: 30 minutes before golden hour until blue hour ends in the evening.
+
+**Tips**
+
+- The sun, the moon and the Milky Way are worked out on your device for the place's own clock. Only the forecast comes from Apple Weather, about ten days ahead.
+- How golden hour will look is a guide from the forecast cloud and rain, not a promise: some cloud often catches the most colour.
+- Saved spots stay on this device.
+
 ### Golden hour on your shoots
 
 Every booking with a location shows golden and blue hour for the shoot day, at the shoot's place and in its time zone, so you can plan outdoor light without doing the math.
 
 1. Add a location to the booking so Kallos One knows where to look up the sun.
-2. The light follows the shoot's time: a morning shoot shows sunrise light (blue hour, then golden hour); an afternoon or evening shoot shows sunset light (golden hour, then blue hour). You'll see it on the Next up and Today cards and at the top of the shoot.
+2. The shoot's page, the widgets and your watch all show the same sun dial for the shoot day: every blue and golden hour start and end time, golden hour as a solid line and blue hour as a dotted one, the sun at the shoot's start, and how long until it. The expected temperature shows with it: in the middle on the shoot's page and your watch, at the top right on the widgets.
 3. When a slightly different time would catch the light, the shoot says so, for example Golden hour ends 7:12am. Start at 6:30am to catch it.
 4. Booked a shoot in another state or country? The times, like the forecast, are the shoot place's own local time.
 5. The same line is added to your Apple Reminders note, so the packing reminder the night before carries the light times too.
@@ -786,36 +804,41 @@ On devices with Apple Intelligence, turn a client's message into a booking or ev
 
 ### Widgets, shortcuts and Live Activities
 
-See your next shoot and what you're owed on the Home Screen, and a countdown on the Lock Screen.
+Your shoot's light, your next shoot and what you're owed on the Home Screen and the Lock Screen.
 
-1. Touch and hold the Home Screen, tap Edit › Add Widget and choose Kallos Studio, Shoot Light or Get Paid.
-2. Kallos Studio, small: your next shoot on a dark card with a ring counting down the days, the time, place and temperature, its golden hour, and whether they've confirmed. Medium: the same with the shoot day's sun dial at its place: golden hour as a solid line and blue hour as a dotted one, with every start and end time, the sun at the shoot's time and the forecast in the middle. Large: This week, your next three shoots with their confirmation, and what you're owed. Tap a shoot to open it.
+1. Touch and hold an empty area of your Home Screen, tap Edit, then Add Widget, and choose Kallos One: Your Day in Light, Living Sky, Next Shoot Photo, Shoot Day, The Week in Light, Moon and Milky Way, Kallos Studio, Shoot Light or Get Paid.
+2. Kallos Studio, small and medium: your next shoot with their photo, the time and place, whether they've confirmed, and the shoot day's sun dial at its place: golden hour as a solid line and blue hour as a dotted one, with every start and end time, the sun at the shoot's time, and a countdown ring in the middle, with the expected temperature at the top right. Large: This week, your next three shoots with their confirmation, the same sun dial, and what you're owed. Tap a shoot to open it.
 3. When nothing is booked, Kallos Studio shows what's still useful (enquiries waiting, money owed and, on the medium size, today's golden hour where you are) with Book a Shoot and Reply.
 4. Shoot Light is a night-blue sun dial of the day's golden and blue hour, with every start and end time, at your next shoot's place (the sun marks the shoot's time), or where you are when nothing is booked. On the Lock Screen it shows golden and blue bars with their times, or a ring counting down to golden hour.
-5. The widgets work in the tinted and clear Home Screen styles too. On the Lock Screen, add the Next Shoot widget for who, when and where your next shoot is, and whether they've confirmed.
-6. Get Paid shows what clients owe you in your main currency and how many invoices are overdue; tap it to open Money › Owed. On the Lock Screen, the Owed circle shows the amount.
-7. On iOS 18 or later, add Sign a Release, Charge or Book a Shoot to Control Center or the Lock Screen: each opens Kallos One ready to go. When Kallos One is locked, it opens after Face ID; in Signing mode, they do nothing.
-8. When you open Kallos One within two hours of a shoot, a Live Activity countdown starts on the Lock Screen. To start one sooner, open the booking and tap ⋯ › Start Live Activity. On an event day, the Live Activity also shows Now and Next from the day's timeline, with a countdown to the next moment; it updates when you tick a moment or tap Running Late. Private moments show only as Private moment.
-9. Touch and hold the Kallos One icon for shortcuts: Sign a Release, Book a Shoot, New Model, Paperwork and Money (it opens at Owed).
+5. The sky widgets follow your next shoot: once a shoot with a place is within ten days (when Apple Weather can forecast it), they show its place and day, named (At The Rocks · Sat 19 Dec), with its golden hour and how it's likely to look. Otherwise they show where you are, named by your city. Moon and Milky Way follows evening and night shoots.
+6. Living Sky is the sky now, with the sun dial and the minutes of gold or blue left. Next Shoot Photo fills with your model's or client's photo, framed on the face. Shoot Day follows the day from call time to wrap up. The Week in Light shows the next seven mornings and evenings at golden hour, coloured by the forecast cloud and rain (some cloud to catch the colour is best), with the best one named. Moon and Milky Way draws the moon at its real phase. Your Day in Light puts them on one page (the full-page size on iOS 27). Where a sun dial has nothing else in its middle, the expected temperature shows there.
+7. On the Lock Screen: Golden Hour, Moon, Smart Light (golden hour, then blue hour, then the moon), Light Quality (soft or harsh light, and when it changes), Sun Compass and Milky Way.
+8. In the tinted and clear Home Screen styles the widgets take iOS's own look and keep colour only where it means something: golden and blue hour, the week's colours, the photo and the faces. The words are the same in every style. On the Lock Screen, add the Next Shoot widget for who, when and where your next shoot is, and whether they've confirmed.
+9. Get Paid shows what clients owe you in your main currency and how many invoices are overdue; tap it to open Money › Owed. On the Lock Screen, the Owed circle shows the amount.
+10. On iOS 18 or later, add Sign a Release, Charge or Book a Shoot to Control Center or the Lock Screen: each opens Kallos One ready to go. When Kallos One is locked, it opens after Face ID; in Signing mode, they do nothing.
+11. When you open Kallos One within two hours of a shoot, a Live Activity countdown starts on the Lock Screen. To start one sooner, open the booking and tap ⋯ › Start Live Activity. On an event day, the Live Activity also shows Now and Next from the day's timeline, with a countdown to the next moment; it updates when you tick a moment or tap Running Late. Private moments show only as Private moment.
+12. Touch and hold the Kallos One icon for shortcuts: Sign a Release, Book a Shoot, New Model, Paperwork and Money (it opens at Owed).
 
 **Tips**
 
 - Widgets show titles, dates, places and amounts only, never notes, wishes or contact details. While sample data is on, they show nothing from it.
 - Forecasts in widgets come from Apple Weather.
+- Shoot Day says when to leave on the day: Leave by 08:05 (the drive from where you are, with traffic, plus your time to get ready), then Leave now in gold. Set how early you arrive in Settings › Getting to the shoot. On the large size, tap a shot or a prep checklist item to tick it off.
+- For the light where you are, Kallos One keeps a position rounded to about 1 km and its city's name on this device, for the widgets only. Turn on Background App Refresh for Kallos One so the week's forecast stays fresh.
 
 ### Kallos One on Apple Watch
 
 Your next shoots, their light and weather, and the shoot clock on your wrist.
 
 1. Kallos One installs on your Apple Watch with the iPhone app (check the Watch app on your iPhone › Available Apps if it doesn't). Open Kallos One on your iPhone once so it can send your shoots.
-2. The watch has three pages; swipe up or turn the Digital Crown. Next Shoot: when (with a countdown), who, where, the forecast, the shoot day's sun dial with the sun at the shoot's time, whether they've confirmed and a small map. Light: the sun dial at the shoot's place, or at your studio or where you are when nothing is booked, with how long until the next golden hour. On every dial golden hour is a solid line and blue hour a dotted one, with every start and end time beside them. Coming Up: the shoots after that; tap one to open it.
+2. The watch has five pages; swipe up and down. Next Shoot: their photo, when, who, where, the forecast, the shoot day's sun dial (the temperature over how long until it), whether they've confirmed and a small map. Light: the screen is the sky; turn the Digital Crown to move through the day, with golden and blue hour, morning and evening, to the minute. Compass: choose the sun, the moon or the Milky Way at the top, and an arrow points to it as you turn, with when and where it rises when it's down. Tonight: the moon's phase, moonrise and moonset with their directions, full dark and the Milky Way. Coming Up: the shoots after that; tap one to open it.
 3. The buttons under the shoot: Start (on the day), Directions, Message and Call. While you shoot, the page counts up and shows Shoot Ended. Your iPhone saves the times, and they show on the shoot. If they confirm by message, tap Mark as Confirmed at the bottom.
 4. Directions opens Maps on the watch, with turn-by-turn on your wrist. Tap the map to do the same. Message offers quick texts (I'm here, Running 10 minutes late, Are you close?, See you soon).
-5. For complications, touch and hold your watch face, tap Edit, swipe to Complications and choose Kallos One. Next Shoot shows when, who and where, with a gold ring or bar filling up over the six hours before it starts. Golden Hour shows the next golden hour with blue hour and a ring filling up over the three hours before it. Tap either to open the matching page.
+5. For complications, touch and hold your watch face, tap Edit, swipe to Complications and choose Kallos One. Next Shoot shows when, who and where, with a gold ring or bar filling up over the six hours before it starts. Golden Hour shows the next golden hour with blue hour and a ring filling up over the three hours before it. Moon, Smart Light, Light Quality, Sun Compass and Milky Way show the same as on your iPhone's Lock Screen, at the next shoot's place or your city. Tap one to open the matching page.
 
 **Tips**
 
-- The watch taps your wrist 15 minutes before golden hour at the day's shoots, and again when it starts. Allow notifications for Kallos One on the watch the first time it asks.
+- The watch taps your wrist 15 minutes before golden hour at the day's shoots and again when it starts, and 10 minutes before blue hour and again when it starts. Allow notifications for Kallos One on the watch the first time it asks.
 - While you shoot, the watch counts up from when you started; nothing stops at the booked time.
 - Your shoots go straight from your iPhone to your own paired watch; nothing goes through a server. The sample studio sends nothing to the watch.
 
@@ -875,7 +898,8 @@ Get the release signed before the shoot. Kallos One creates a sealed A4 PDF.
 
 **Tips**
 
-- TFP with an adult friend and no release wanted? On the shoot's Paperwork, tap ⋯ beside their release and choose No Release Needed (Friend, TFP). The row then says No release needed and it isn't counted as to sign. It's offered only for TFP, never for a model under 18 or on an adults-only shoot. Tap ⋯ again for Needs a Release After All, or sign one anyway.
+- TFP with an adult friend and no release wanted? On the shoot's Paperwork, tap ⋯ beside their release and choose No Release Needed (Friend, TFP). The row then says No release needed, the shoot shows Release not needed, and it isn't counted as to sign. It's offered only for TFP, never for a model under 18 or on an adults-only shoot. Changed your mind? Tap ⋯ again and choose Needs a Release After All: the row shows Sign again.
+- Can't meet before the shoot? On the booking's Paperwork, tap Send to Sign on Their Phone… under the model's release: the model signs on their own phone, or for a model under 18 their parent or guardian does (see Sign on their phone).
 - The button stays greyed out until everything required is complete. The orange list says what's missing, and in Step by Step a short line above the button says what's still needed (for example, Tick the consent box to sign).
 - Verify checks that the PDF hasn't been changed since it was signed. If the booking has extra terms (for example Swimwear & lingerie or Nudity), they're shown above the signature pad and added to the end of the release, unless your template already covers them.
 - Check before signing never shows your private notes or the model's comfort level.
@@ -1012,19 +1036,19 @@ Let the model sign on a bigger screen (an iPad, or a Mac with a pen tablet) whil
 
 ### Sign on their phone
 
-Send a client agreement or an Event Agreement to the client's own phone. They read and sign it in any browser: no app, no account.
+Send a client agreement, an Event Agreement or a model release to their own phone. They read and sign it in any browser: no app, no account.
 
 1. Set it up once, free, in about 5 minutes. Open Settings › Security & Signing › Sign on Their Phone, tap Make a Connection Key, then tap Copy Connection Key.
 2. Tap Set Up on Cloudflare. Sign in to a free Cloudflare account and a free GitHub account (or make them), tap Deploy and, when it asks for SIGN_KEY, paste your connection key. The setup guide on the Kallos One website goes through every step.
 3. Back in Kallos One, type the address Cloudflare shows for your worker (for example https://kallos-sign.yourname.workers.dev) and tap Test Connection. Connected means you're ready.
-4. On a booking's Paperwork (or an event's Event Agreement page), tap Send to Sign on Their Phone…, check the name and email of the person signing, and tap Make the Link.
-5. Tap Share the Link… to send it by WhatsApp, Messages or email. Then send the 6-digit code a different way: tap Email the Code, or tell them.
+4. On a booking's Paperwork (or an event's Event Agreement page), tap Send to Sign on Their Phone…, check the name, email and mobile of the person signing, and tap Make the Link. For a model release, also say whether you've checked their photo ID.
+5. Tap Send the Link by WhatsApp or Send the Link by Messages (or Share the Link…). Then send the 6-digit code as its own message: Send the Code by WhatsApp or by Messages, Email the Code, or tell them.
 6. When they've signed, To do on Today says so. Open the booking or event, tap Review and Finish, check it and tap Finish. The signed PDF goes where one signed in person does.
 
 **Tips**
 
 - What the client sees: your studio's name and logo, the details printed on the agreement (yours and theirs, as they were when you sent it), the agreement exactly as it would print (Urdu right to left), the consent to sign electronically, a box for their full name and a pad to sign with a finger. Signing unlocks once they've scrolled to the end, or tapped I've Read It.
-- Model releases and property releases are always signed in person. So are adults-only shoots: Kallos One can't check the client's age or ID on their phone.
+- Model releases: an adult model signs on their own phone. For a model under 18 it goes to their parent or guardian, who accepts the guardian warranty and signs; the model then signs their own assent at the shoot (tap Sign on their release). When the shoot starts, Kallos One reminds you to check their photo ID: tap ID Checked on the shoot's clock card. Property releases are always signed in person, and so are client agreements and Event Agreements for adults-only shoots.
 - Safety: the agreement is locked on your device before it leaves, so the storage on Cloudflare can't read it. The key that opens it is only in the link (after the #, a part browsers never send to a server), and the code is never in the link. After 3 wrong codes the link stops working. Links work for 7 days. The signing page runs in your own Cloudflare account, so keep that account safe with two-step sign-in.
 - The signed PDF records when it was sent and when it was signed, your signing address, the email the code went to (only when you emailed it from Kallos One; otherwise that you gave it separately), the country and IP address it was signed from, and that everything matched exactly what you sent. Your own signature is dated when you tap Finish.
 - If something doesn't match what you sent (the text, the details or the name typed), or this device can't open it, it shows as Needs your check and nothing is deleted. Tap Try Again, or Discard (it asks first) and send it again.
